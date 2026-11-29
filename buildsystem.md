@@ -10,7 +10,7 @@ branch/remote state — never assume a shared branch name.
 Layer MASTER (private) owns the registry; public repos build from derived data.
 
 1. **master-area** — master build. Input: `build-config.yaml` (single source of truth).
-   Tool: `vaos-repos-master-config/masterbuild-cli.sh`
+   Tool: `vaos-master-repos-config/masterbuild-cli.sh`
    (`bash <cli> build | check | list [repo-id]`, runtime python3 + PyYAML).
    `build` renders `repos/{id}.yaml` from config; `check` compares generated files
    against config (`MISS` / `DRIFT` / `ORPHAN`) and exits 1 on any drift. Output is
@@ -29,7 +29,7 @@ Layer MASTER (private) owns the registry; public repos build from derived data.
 
 Run from repo root, in order.
 
-- `master-area`:   `bash vaos-repos-master-config/masterbuild-cli.sh check` → `git diff --check`
+- `master-area`:   `bash vaos-master-repos-config/masterbuild-cli.sh check` → `git diff --check`
 - `governance`:    `git diff --check`
 - `vaos`:          `sh vaos-portable/vaos-portable-install.sh validate` →
                    `sh vaos-portable/vaos-common-tools/tools/glagol.sh selftest` →
@@ -52,5 +52,5 @@ by the repo files (`alias:` field): `master-area` = `MASTER` → addressable as 
 
 ## Source of truth
 
-- Repo registry: `master-area/vaos-repos-master-config/build-config.yaml`
+- Repo registry: `master-area/vaos-master-repos-config/build-config.yaml`
 - This document: `governance/buildsystem.md` (public definition)

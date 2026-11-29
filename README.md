@@ -18,7 +18,7 @@ Public registry of the `vaos-uva` GitHub org's public repositories.
 `vaos-repos-registry.yaml` defines every public repo with its repo key (`GOV` / `VAOS` / `ARCHMODELS`),
 spec (`[ @VAOS, public, … ]`), remote, role, languages, entrypoints, and validation gates.
 
-- Source of truth: the private `vaos-uva/master-area` repo, `vaos-repos-master-config/build-config.yaml`.
+- Source of truth: the private `vaos-uva/master-area` repo, `vaos-master-repos-config/build-config.yaml`.
 - Scope here: public repos only (`spec[1] = public`). Private `/@UVA` entries of the master registry are deliberately excluded.
 - Drift rule: change the master config first, then regenerate this file and commit both repos — never hand-edit this registry (r03 deterministic, r09 templates-not-manual).
 

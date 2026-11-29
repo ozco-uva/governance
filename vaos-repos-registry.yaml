@@ -1,5 +1,5 @@
 # VAOS-UVA public repo registry (GOV mirror)
-# Source of truth: vaos-uva/master-area vaos-repos-master-config/build-config.yaml
+# Source of truth: vaos-uva/master-area vaos-master-repos-config/build-config.yaml
 # Scope: public repos only (@VAOS). Private /@UVA entries are excluded here.
 # Aliases: repo keys may carry an -> alias address (defined in the master registry).
 # Do not edit drift: change master-area build-config, regenerate, commit both repos.
